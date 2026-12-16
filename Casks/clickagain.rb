@@ -1,6 +1,6 @@
 cask "clickagain" do
-  version "1.1.0"
-  sha256 "ba31af71d18631e6b13e0fa4b197cd9bc7334df781b053e556cafb1d6bb61ba3"
+  version "1.1.1"
+  sha256 "86aaeda8a3c102fb515c1148028841295111b55e062ff173f7b29cddf5ecba5e"
 
   url "https://github.com/qingtengCHINA/ClickAgain/releases/download/v#{version}/ClickAgain-#{version}.dmg"
   name "ClickAgain"
